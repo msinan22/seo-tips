@@ -1,0 +1,112 @@
+For a new website, you can find SEO keywords **before publishing it** by researching what potential customers search for on Google.
+
+For the Malabar Spice Deck restaurant website, I would use the following methods.
+
+## **1. Google Autocomplete**
+
+Go to [Google](https://www.google.com/?utm_source=chatgpt.com) and start typing a phrase without pressing Enter.
+
+For example:
+
+- `restaurant in ramanattukara`
+- `malabar spice deck`
+- `family restaurant near ramanattukara`
+- `biryani restaurant in kozhikode`
+
+Google will suggest related searches. Note down the relevant ones.
+
+These suggestions can help you discover keywords, but they don't tell you the exact search volume.
+
+## **2. Google Keyword Planner**
+
+This is particularly useful for finding search volume and additional keyword ideas.
+
+1. Open [Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/?utm_source=chatgpt.com).
+2. Sign in with your Google account.
+3. Select **Discover new keywords**.
+4. Enter a few relevant phrases, such as `restaurant in Ramanattukara`.
+5. Set the target location to India or a more specific available location.
+6. Review the suggested keywords and their average monthly searches.
+
+You may need to set up a Google Ads account. Search volume may be shown as a range, depending on your account.
+
+**Note:** The competition metric in Keyword Planner refers to paid advertising competition, not organic SEO difficulty.
+
+## **3. Google related searches**
+
+Search for a keyword normally and look for related searches on the results page.
+
+For example, searching for `restaurants in Ramanattukara` may reveal other relevant searches involving:
+
+- Family restaurants
+- Restaurant menus
+- Biryani
+- Restaurants near a particular location
+- Restaurants with parking
+
+Only target keywords that accurately describe the restaurant and its services.
+
+## **4. Google Trends**
+
+Open [Google Trends](https://trends.google.com/trends/?utm_source=chatgpt.com) to compare keywords.
+
+For example, compare:
+
+- `Malabar restaurant`
+- `Family restaurant`
+- `Biryani restaurant`
+
+Set the location to Kerala and compare their popularity over the past 12 months.
+
+Google Trends shows **relative search interest**, not exact search volume. Very local keywords may not have enough data.
+
+## **5. Analyse competing websites**
+
+Search for the keywords you want the website to rank for. Examine the top-ranking websites and look at their:
+
+- Page titles
+- Main headings
+- Menu descriptions
+- Location information
+- Content about their services and facilities
+
+This helps you understand what type of content Google is ranking for that search.
+
+## **6. Create a keyword list**
+
+For your restaurant website, you could start with this list of **candidate keywords**:
+
+| Keyword                            | Search intent             | Priority            |
+| ---------------------------------- | ------------------------- | ------------------- |
+| Malabar Spice Deck                 | Find the restaurant       | High                |
+| Malabar Spice Deck menu            | View menu                 | High                |
+| Restaurant in Ramanattukara        | Find a restaurant         | High                |
+| Family restaurant in Ramanattukara | Find a family dining spot | High, if applicable |
+| Malabar restaurant in Kozhikode    | Find regional cuisine     | Medium              |
+| Biryani in Ramanattukara           | Find a particular dish    | High, if served     |
+
+These are suggested keywords, not verified search-volume figures.
+
+## **7. Where should you add these keywords in your code?**
+
+For a single-page website, you can use keywords naturally in the title, headings, description and visible content.
+
+For example:
+
+```
+<title>Malabar Spice Deck | Restaurant in Ramanattukara</title>
+
+<meta name="description"
+      content="Explore the menu, location and contact details
+      of Malabar Spice Deck in Ramanattukara.">
+
+<h1>Malabar Spice Deck</h1>
+
+<h2>Our Restaurant Menu</h2>
+
+<h2>Visit Our Restaurant in Ramanattukara</h2>
+```
+
+Avoid adding a long list of hidden keywords or repeatedly stuffing keywords into the page. Google does not use the `meta keywords` tag for ranking.
+
+**My recommendation:** Start with Google Keyword Planner to discover keywords, then manually examine the search results for your most important keywords. Once the website is published, use Search Console to see which keywords are actually generating impressions and clicks.
